@@ -72,7 +72,7 @@ typedef struct sll
 
 Consider the polynomial:
 
-P(x) = 3x³ + 4x² + 5author Thummala Akhila
+P(x) = 3x³ + 4x² + 5
 
 
 
