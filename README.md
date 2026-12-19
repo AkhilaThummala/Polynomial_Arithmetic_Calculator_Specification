@@ -1,0 +1,2 @@
+# AkhilaThummala-Polynomial_Arithmetic_Calculator_Specification
+Implementation of polynomial operations using C programming.
