@@ -147,15 +147,22 @@ P2(x) = 2x² + x + 2
 
 **Addition**
 
-P1(x) + P2(x) = 3x³ + 6x² + x + 7
+P1(x) + P2(x) = 3x³ + 4x² + 5 + 2x² + x + 2
+              = 3x³ + 6x² + x + 7
 
 **Subtraction**
 
-P1(x) - P2(x) = 3x³ + 2x² - x + 3
+P1(x) - P2(x) = 3x³ + 4x² + 5 - (2x² + x + 2)
+              = 3x³ + 4x² + 5 - 2x² - x - 2
+              = 3x³ + 2x² - x + 3
 
 **Multiplication**
 
-P1(x) × P2(x) = 6x⁵ + 11x⁴ + 4x³ + 13x² + 5x + 10
+P1(x) × P2(x) = (3x³ + 4x² + 5) × (2x² + x + 2)
+
+= 6x⁵ + 3x⁴ + 6x³ + 8x⁴ + 4x³ + 8x² + 10x² + 5x + 10
+
+= **6x⁵ + 11x⁴ + 10x³ + 18x² + 5x + 10**
 
 **Evaluation**
 
