@@ -36,6 +36,8 @@ The application also provides a file-based history management system to save and
 ```text
 Polynomial-Arithmetic-Calculator/
 │
+├──polynomial-operations.webp
+├──evaluation-history.webp
 ├── main.c          # Main program and operation control
 ├── header.h        # Structure definitions and function declarations
 ├── menu.c          # Menu-driven interface
