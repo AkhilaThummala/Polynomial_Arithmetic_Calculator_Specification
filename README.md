@@ -187,6 +187,17 @@ Through this project, the following concepts are implemented and practised:
 - File handling and persistent operation history.
 - Memory management in C.
 
+## Program Output
+
+### Polynomial Arithmetic Operations
+
+<img width="467" height="947" alt="Screenshot 2026-12-19 184449" src="https://github.com/user-attachments/assets/98b37b51-1563-4338-abb9-c017abea0316" />
+
+
+### Polynomial Evaluation and History
+<img width="817" height="880" alt="Screenshot 2026-12-19 184533" src="https://github.com/user-attachments/assets/e71f4ddf-9c8d-48d1-acb8-f1f2d7aac57f" />
+
+
 ## Author
 
 **Thummala Akhila**
