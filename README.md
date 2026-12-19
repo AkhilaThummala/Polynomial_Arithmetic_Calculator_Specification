@@ -101,7 +101,7 @@ Each node stores a coefficient and its corresponding exponent.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/USERNAME/Polynomial-Arithmetic-Calculator.git
+git clone https://github.com/akhila123/Polynomial-Arithmetic-Calculator.git
 ```
 
 ### 2. Navigate to the Project Directory
