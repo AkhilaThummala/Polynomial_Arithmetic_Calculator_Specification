@@ -107,7 +107,7 @@ git clone https://github.com/AkhilaThummala/AkhilaThummala-Polynomial_Arithmetic
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Polynomial-Arithmetic-Calculator
+cd AkhilaThummala-Polynomial_Arithmetic_Calculator_Specification
 ```
 
 ### 3. Compile the Program
